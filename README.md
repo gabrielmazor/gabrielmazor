@@ -15,15 +15,18 @@
 
 ## The short version
 
-Since I was a kid I've been playing with electronics: planning boards, soldering things together, taking apart whatever had a circuit in it. That never stopped. It just got a bigger board, and the board is now a whole home.
+Since I was a kid I've been planning electronics, soldering boards, and taking apart anything with a circuit in it. That never stopped. It just got a bigger board: a whole home.
 
-My own apartment came first: 100+ devices, fully automated, with stronger opinions about when the lights should be on than I have. Then a few small projects for friends and family, then bigger ones for paying clients, and most recently a penthouse with 50+ lighting loads that now run fully autonomously. Shabbat mode included. Yes, it handles Shabbat. Now it's a company.
+My own apartment came first: 100+ devices, fully automated, with stronger opinions about when the lights should be on than I have. Then small projects for friends and family, bigger ones for paying clients, and most recently a penthouse with 50+ lighting loads that now run fully autonomously, Shabbat mode included. Now it's a company.
 
-The route here: a web studio (**Brender**, 2017 to 2021) that shipped 150+ projects for 27 clients, Bezeq and AudioCodes among them; four years at **SAP.iO Foundries** working with startups on technical integrations and go-to-market; and in 2026, after SAP, a move to **HED** as a Solution Engineer. I know exactly what "make the logo bigger" means in Hebrew, English and Russian.
+**The route here**
+- **Brender** (2017 to 2021): a web studio, 150+ projects for 27 clients, Bezeq and AudioCodes among them. I know exactly what "make the logo bigger" means in Hebrew, English and Russian.
+- **SAP.iO Foundries** (four years): technical integrations and go-to-market with early-stage startups.
+- **HED** (2026): Solution Engineer.
 
 ## How I think
 
-I studied design and UX/UI, and it's the backbone of how I do product. I start with the person standing in a dark hallway reaching for a switch, then work backwards to the system that should have already turned the light on. Design gives me the *why* and the *feel*. Engineering lets me build it myself. The M.Sc. in machine learning is where I'm pointing it next: homes that learn a household's rhythm instead of waiting for rules.
+Design and UX/UI are the backbone of how I do product. I start with a person in a dark hallway reaching for a switch, then work backwards to the system that should have already turned the light on. Design gives me the *why* and the *feel*. Engineering lets me build it myself. Machine learning, from my M.Sc., is where I'm pointing it next: homes that learn a household's rhythm instead of waiting for rules.
 
 ## What I'm up to right now
 
@@ -54,7 +57,7 @@ I studied design and UX/UI, and it's the backbone of how I do product. I start w
       entity_id: all
 ```
 
-That's the whole business model in twelve lines: a house that notices you left, so you don't have to. I also spent an embarrassing amount of time making presence sensors stop turning the lights off while I sit still at my desk. The M.Sc. was easier.
+That's the whole business model in a dozen lines: a house that notices you left, so you don't have to. I also spent an embarrassing amount of time making presence sensors stop turning the lights off while I sit still at my desk. The M.Sc. was easier.
 
 ## Things I've built
 
@@ -99,11 +102,11 @@ That's the whole business model in twelve lines: a house that notices you left, 
 
 ## Background
 
-- 🎨 **Diploma** in Design and UX/UI
 - 🎓 **M.Sc.** Machine Learning and Data Science, Reichman University (final project in progress)
 - 🎓 **B.A.** Business Administration with Digital Innovation, Reichman University
+- 🎨 **Diploma** in Design and UX/UI, Mentor College
 - 🗣️ Hebrew, English, Russian
-- 🧠 Highly technical, mission-driven, and a problem solver by default. Technical enough to build the system, designer enough to care how it feels, stubborn enough to ship it. Hand me a messy goal and a box of parts, and I'll come back with a working product and an explanation a client can follow.
+- 🧠 Highly technical, mission-driven, and a problem solver by default. Hand me a messy goal and a box of parts, and I'll come back with a working product.
 
 ## Say hello
 
