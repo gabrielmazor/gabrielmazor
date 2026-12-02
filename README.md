@@ -21,7 +21,7 @@ My own apartment came first: 100+ devices, fully automated, with stronger opinio
 
 **The route here**
 - **Brender** (2017 to 2021): a web studio, 150+ projects for 27 clients, Bezeq and AudioCodes among them. I know exactly what "make the logo bigger" means in Hebrew, English and Russian.
-- **SAP.iO Foundries** (four years): technical integrations and go-to-market with early-stage startups.
+- **SAP, SAP.iO Foundries** (2021 to 2025): technical integrations and go-to-market with early-stage startups.
 - **HED** (2026): Solution Engineer.
 
 ## How I think
