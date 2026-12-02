@@ -1,8 +1,8 @@
 <h1 align="center">Gabriel Mazor</h1>
 
 <p align="center">
-  <b>I build homes that run themselves, and models that mostly do too.</b><br>
-  Co-founder at <a href="https://wishzz.com">wishzz.</a> &nbsp;·&nbsp; M.Sc. Machine Learning &amp; Data Science &nbsp;·&nbsp; Israel
+  <b>I build homes that run themselves, from the circuit board to the interface.</b><br>
+  Co-founder at <a href="https://wishzz.com">wishzz.</a> &nbsp;·&nbsp; Design &amp; UX/UI &nbsp;·&nbsp; M.Sc. Machine Learning &amp; Data Science &nbsp;·&nbsp; Israel
 </p>
 
 <p align="center">
@@ -15,17 +15,23 @@
 
 ## The short version
 
-I automated my own apartment five years ago. It now runs 100+ devices and has stronger opinions about when the lights should be on than I do.
+Since I was a kid I've been playing with electronics: planning boards, soldering things together, taking apart whatever had a circuit in it. That never stopped. It just got a bigger board, and the board is now a whole home.
 
-Then I did it for a cousin (45 devices), a friend, and a penthouse planned from scratch: about 50 lighting loads, 15 blinds, multimedia, and a Shabbat mode. Yes, it handles Shabbat. Now it's a company.
+My own apartment came first: 100+ devices, fully automated, with stronger opinions about when the lights should be on than I have. Then a few small projects for friends and family, then bigger ones for paying clients, and most recently a penthouse with 50+ lighting loads that now run fully autonomously. Shabbat mode included. Yes, it handles Shabbat. Now it's a company.
 
-Before that, four years at **SAP.iO Foundries** working with startups on technical integrations and go-to-market, and a web studio (**Brender**, 2017 to 2021) that shipped 150+ projects for 27 clients, Bezeq and AudioCodes among them. I know exactly what "make the logo bigger" means in Hebrew, English and Russian.
+The route here: a web studio (**Brender**, 2017 to 2021) that shipped 150+ projects for 27 clients, Bezeq and AudioCodes among them; four years at **SAP.iO Foundries** working with startups on technical integrations and go-to-market; and in 2026, after SAP, a move to **HED** as a Solution Engineer. I know exactly what "make the logo bigger" means in Hebrew, English and Russian.
+
+## How I think
+
+I studied design and UX/UI, and it's the backbone of how I do product. I start with the person standing in a dark hallway reaching for a switch, then work backwards to the system that should have already turned the light on. Design gives me the *why* and the *feel*. Engineering lets me build it myself. The M.Sc. in machine learning is where I'm pointing it next: homes that learn a household's rhythm instead of waiting for rules.
 
 ## What I'm up to right now
 
-**[wishzz.](https://wishzz.com)** Premium-feeling smart homes for homes that aren't premium-priced. The pitch: anyone can make a home *controllable*. We make it *autonomous*. Scenes that trigger themselves, lighting and climate that follow the people living there, and one app that doesn't feel like a settings menu. I design the systems, write the logic, and build the interface.
+**[wishzz.](https://wishzz.com)** I'm co-founding a home automation company for Israeli homes. The pitch: any home can be made *controllable*. We make it *autonomous*. Scenes that trigger themselves, lighting and climate that follow the people living there, and zero "which app was that in?" I design the systems, write the logic, and build the interface.
 
-**Savvy Cards.** My own library of 23 custom dashboard card modules: lights, climate, media, covers, cameras, energy, scenes. It's the face of every Wishzz home, and you can [poke at the demo](https://demo.wishzz.com) on phone, tablet, wall panel or desktop.
+**WishzzOS.** The operating system your home was missing. Instead of a drawer full of hubs and a phone full of apps, one layer built from modules (lighting, climate, shutters, media, energy, scenes) that plug into the same core. A home gets a new ability by adding a module, not another app.
+
+**Wishzz UI**, previously known as Savvy Cards. The interface layer of WishzzOS: custom dashboard cards for lights, climate, media, covers, cameras, energy and scenes, designed to feel like a product and not a settings menu. [Poke at the live demo](https://demo.wishzz.com) on phone, tablet, wall panel or desktop.
 
 **M.Sc. final project.** A brain tumor segmentation study asking a question every hospital eventually asks: *a model trained at some hospitals, does it survive contact with the others?* Cross-institution generalization, per-patient Dice, patient-level splits, and a firm policy of not fooling ourselves with leaky evaluation.
 
@@ -48,7 +54,7 @@ Before that, four years at **SAP.iO Foundries** working with startups on technic
       entity_id: all
 ```
 
-That's the whole business model in twelve lines: a house that notices you left, so you don't have to. I also spent an embarrassing amount of time making presence sensors stop turning the lights off while I sit still at my desk. The thesis was easier.
+That's the whole business model in twelve lines: a house that notices you left, so you don't have to. I also spent an embarrassing amount of time making presence sensors stop turning the lights off while I sit still at my desk. The M.Sc. was easier.
 
 ## Things I've built
 
@@ -93,10 +99,11 @@ That's the whole business model in twelve lines: a house that notices you left, 
 
 ## Background
 
+- 🎨 **Diploma** in Design and UX/UI
 - 🎓 **M.Sc.** Machine Learning and Data Science, Reichman University (final project in progress)
 - 🎓 **B.A.** Business Administration with Digital Innovation, Reichman University
 - 🗣️ Hebrew, English, Russian
-- 🧠 My edge isn't being the world's strongest ML engineer. It's being technical enough to build it, stubborn enough to finish it, and good enough at problems to know which one to solve first.
+- 🧠 Highly technical, mission-driven, and a problem solver by default. Technical enough to build the system, designer enough to care how it feels, stubborn enough to ship it. Hand me a messy goal and a box of parts, and I'll come back with a working product and an explanation a client can follow.
 
 ## Say hello
 
